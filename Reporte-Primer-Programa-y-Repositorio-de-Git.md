@@ -82,6 +82,18 @@ user.name=Luis-Guadalupe-Barron
 user.email= 124049120@upq
 ```
 3. Inicializar nuestro repositorio  
-P
+Para iniciar nuestro repositorio debemos de ingresar el siguiente codigo. El cual nos creara un archivo .git donde guardara la información necesaria para el control de versiones. 
+```Python
+git init 
+```
+> Deberás ver un mensaje similar a este:
+```Python
+Initialized empty Git repository in C:/Users/LENOVO/Desktop/Proyecto_01
+
+``` 
+Puedes ver el archivo creado con el comando `ll` , te mostrara los archivos de la carpeta de tu proyecto y el `.git`
+
+4. Estatus de nuestro repositorio  
+# **pene**
 
 
