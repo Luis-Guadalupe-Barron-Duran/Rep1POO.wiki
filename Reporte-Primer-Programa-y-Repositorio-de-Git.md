@@ -94,6 +94,6 @@ Initialized empty Git repository in C:/Users/LENOVO/Desktop/Proyecto_01
 Puedes ver el archivo creado con el comando `ll` , te mostrara los archivos de la carpeta de tu proyecto y el `.git`
 
 4. Estatus de nuestro repositorio  
-# **pene**
+
 
 
