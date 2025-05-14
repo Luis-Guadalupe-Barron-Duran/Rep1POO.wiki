@@ -93,7 +93,31 @@ Initialized empty Git repository in C:/Users/LENOVO/Desktop/Proyecto_01
 ``` 
 Puedes ver el archivo creado con el comando `ll` , te mostrara los archivos de la carpeta de tu proyecto y el `.git`
 
-4. Estatus de nuestro repositorio  
+#### 4. Estatus de nuestro repositorio 
+Para poder ver la rama de la carpeta en la que estamos, además de los archivos y los commits que realicemos en el futuro podemos usar el comando de `git status`. Se mostrara algo como esto en caso de no tener archivdo
 
+```Python
+No commits yet
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+
+    HelloWorld.java
+```
+En caso de tener algún archivo agregado en tu repositorio: 
+```Python
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+
+    new file:   HelloWorld.java
+```
+
+Nota: Si en la dirección de tu archivo aparece la leyenda `(master)` debes cambiarla para evitar algun problema a futuro, para esto debes situarte en tu carpeta principal donde tienes todos los archivos o carpetas de tu repositorio. Una vez ahí puedes agregar el siguiente comando para cambiar los permisos a main.
+```
+git branch -m master main
+git branch -M master main
+```
+
+Puedes comprobar que cambio con el comando de `git status`  
+#### 5. 
 
 
