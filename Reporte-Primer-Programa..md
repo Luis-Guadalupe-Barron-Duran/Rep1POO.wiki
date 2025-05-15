@@ -1,4 +1,4 @@
-# Reporte Primer Programa y Repositorio de Git
+# Reporte Primer Programa 
 ---
 ## Programa de JAVA.
 1. #### Primero nos situaremos en un lugar de nuestra memoria donde podamos crear carpetas o guardar archivos. Esto lo hacemos con el comando de **cd** 
