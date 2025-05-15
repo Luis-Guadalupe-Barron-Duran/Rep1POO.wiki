@@ -141,6 +141,7 @@ Para agregar los archivos al repositorio puedes hacerlo con el comando de `git a
 git add .
 ```
 > Los archivos que están en gitignore no se mostraran en el repositorio.  
+
 Una vez que subiste tus archivos debes agregar un `Commit`, con esto puedes saber quien edito o realizo cambios en tu repositorio y llevar una mejor organización si tienes un equipo de trabajo. 
 
 ```Python
