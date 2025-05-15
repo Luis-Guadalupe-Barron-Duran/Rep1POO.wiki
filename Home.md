@@ -1,1 +1,2 @@
-Welcome to the Rep1POO wiki!
+Bienvenido a mi wiki!. 
+
