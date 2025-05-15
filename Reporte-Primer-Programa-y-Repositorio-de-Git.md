@@ -222,7 +222,9 @@ git pull
 ```
 > Si no realizaste cambios solo te aparecera la leyenda: `Already up to date`.  
 
-Si todo esta bien debe aparecer tu repositorio en GitHub:
+Si todo esta bien debe aparecer tu repositorio de la siguiente manera en GitHub:  
+<img src="https://github.com/user-attachments/assets/c43e7010-07f0-4f77-a73c-7ab459c2fd9c" width="400">
+
 
 
 
